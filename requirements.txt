@@ -1,0 +1,35 @@
+
+# LangChain and LangGraph
+langchain
+langchain-community
+langgraph
+langchain-core
+
+# OpenAI integration
+langchain-openai
+openai
+
+# Groq integration
+langchain-groq
+groq
+
+# Google Gemini integration
+langchain-google-genai
+google-genai
+
+# Mistral integration
+langchain-mistralai
+mistralai
+
+# Environment variables
+python-dotenv
+
+# Supporting libraries
+pydantic
+requests
+httpx
+faiss-cpu
+tiktoken
+fastapi
+uvicorn
+langchain_huggingface
